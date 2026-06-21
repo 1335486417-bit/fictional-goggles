@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="545mm" height="235mm" viewBox="0 0 545 235">
+  <title>《文学理论的空间转向研究》封面展开设计</title>
+  <desc>Academic book cover spread: flaps, back cover, spine, and front cover for a layered textual space concept.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4f3ef"/>
+      <stop offset="100%" stop-color="#e7e9e8"/>
+    </linearGradient>
+    <linearGradient id="blueGrey" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d8dee1" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#aebbc1" stop-opacity="0.46"/>
+    </linearGradient>
+    <pattern id="fineGrid" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M 8 0 L 0 0 0 8" fill="none" stroke="#9aa5a8" stroke-width="0.18" opacity="0.28"/>
+    </pattern>
+    <pattern id="textLines" width="42" height="18" patternUnits="userSpaceOnUse">
+      <path d="M0 3 H34 M0 8 H40 M0 13 H27" stroke="#556066" stroke-width="0.45" opacity="0.34"/>
+    </pattern>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0.8" dy="1.2" stdDeviation="1.1" flood-color="#465056" flood-opacity="0.16"/>
+    </filter>
+    <style>
+      .guide{fill:none;stroke:#c2c5c3;stroke-width:.35;stroke-dasharray:2 2;opacity:.55}
+      .micro{font-family:'Source Han Sans SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:3.2px;letter-spacing:.35px;fill:#6a7070}
+      .body{font-family:'Source Han Serif SC','Noto Serif CJK SC','SimSun',serif;font-size:5px;line-height:1.65;fill:#3c4142}
+      .title{font-family:'Source Han Serif SC','Noto Serif CJK SC','SimSun',serif;font-weight:700;fill:#171b1d;letter-spacing:1.2px}
+      .subtitle{font-family:'Source Han Sans SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#3e4547;letter-spacing:.45px}
+      .spine{font-family:'Source Han Serif SC','Noto Serif CJK SC','SimSun',serif;font-weight:700;fill:#1b2022;letter-spacing:1.1px}
+    </style>
+  </defs>
+
+  <rect width="545" height="235" fill="url(#paper)"/>
+  <rect width="545" height="235" fill="url(#fineGrid)" opacity="0.38"/>
+
+  <!-- Print-area guides: left flap, back cover, spine, front cover, right flap -->
+  <path class="guide" d="M70 0 V235 M235 0 V235 M310 0 V235 M475 0 V235"/>
+  <text x="10" y="222" class="micro">前勒口</text>
+  <text x="86" y="222" class="micro">封底</text>
+  <text x="259" y="222" class="micro">书脊</text>
+  <text x="334" y="222" class="micro">正封</text>
+  <text x="492" y="222" class="micro">后勒口</text>
+
+  <!-- Shared faint spatial planes across spread -->
+  <g opacity="0.24" filter="url(#softShadow)">
+    <polygon points="86,60 205,47 225,126 104,139" fill="url(#blueGrey)" stroke="#7f8d92" stroke-width=".45"/>
+    <polygon points="32,88 154,76 171,153 48,166" fill="none" stroke="#8c979b" stroke-width=".42"/>
+    <polygon points="484,71 536,65 548,130 496,136" fill="url(#blueGrey)" stroke="#7f8d92" stroke-width=".35"/>
+  </g>
+
+  <!-- Back cover text placeholders -->
+  <text x="88" y="34" class="subtitle" font-size="7">内容简介</text>
+  <line x1="88" y1="39" x2="210" y2="39" stroke="#9a3333" stroke-width=".55" opacity=".8"/>
+  <text x="88" y="52" class="body">
+    <tspan x="88" dy="0">本书以20世纪后半叶以来西方人文社会科学中的</tspan>
+    <tspan x="88" dy="8">“空间转向”为理论背景，系统考察文学理论研究</tspan>
+    <tspan x="88" dy="8">从时间中心主义向空间范式转型的思想路径。</tspan>
+    <tspan x="88" dy="8">作者从空间概念的哲学源流出发，梳理列斐伏尔、</tspan>
+    <tspan x="88" dy="8">福柯、哈维、索亚等重要理论资源，构建文学空间</tspan>
+    <tspan x="88" dy="8">批评的新理论框架。</tspan>
+  </text>
+  <text x="88" y="136" class="subtitle" font-size="7">作者简介</text>
+  <text x="88" y="150" class="body">
+    <tspan x="88" dy="0">谢欣然，文学理论与文艺学研究者。</tspan>
+    <tspan x="88" dy="8">研究方向包括西方文论、空间理论与文学批评。</tspan>
+  </text>
+  <rect x="190" y="188" width="31" height="22" fill="none" stroke="#666" stroke-width=".45" opacity=".65"/>
+  <text x="193" y="201" class="micro">条形码区</text>
+
+  <!-- Spine -->
+  <rect x="235" y="0" width="75" height="235" fill="#ececea" opacity="0.72"/>
+  <line x1="272.5" y1="20" x2="272.5" y2="215" stroke="#9a3333" stroke-width=".65" opacity=".85"/>
+  <text class="spine" font-size="9" transform="translate(263 190) rotate(-90)">文学理论的空间转向研究</text>
+  <text class="subtitle" font-size="5" transform="translate(284 160) rotate(-90)">谢欣然 著</text>
+  <text class="subtitle" font-size="4.2" transform="translate(284 78) rotate(-90)">陕西师范大学出版总社</text>
+
+  <!-- Front cover -->
+  <g transform="translate(310 0)">
+    <text x="20" y="30" class="micro">LITERARY THEORY · SPATIAL TURN · CRITICAL PARADIGM</text>
+    <text x="22" y="58" class="title" font-size="17">
+      <tspan x="22" dy="0">文学理论的</tspan>
+      <tspan x="22" dy="22">空间转向研究</tspan>
+    </text>
+    <text x="23" y="108" class="subtitle" font-size="5.8">
+      <tspan x="23" dy="0">全球化语境下文学空间理论</tspan>
+      <tspan x="23" dy="8">与批评范式的重构</tspan>
+    </text>
+
+    <!-- Layered textual space -->
+    <g transform="translate(17 124)" filter="url(#softShadow)">
+      <polygon points="7,38 111,20 141,56 36,76" fill="#cfd7db" opacity="0.44" stroke="#728087" stroke-width=".55"/>
+      <polygon points="17,26 120,9 149,44 45,64" fill="#dce2e4" opacity="0.54" stroke="#75848a" stroke-width=".55"/>
+      <polygon points="29,15 131,0 157,33 54,52" fill="#e8ecec" opacity="0.78" stroke="#7f8a8d" stroke-width=".55"/>
+      <polygon points="43,3 142,-10 164,19 66,37" fill="#f3f4f2" opacity="0.90" stroke="#879094" stroke-width=".55"/>
+      <polygon points="29,15 131,0 157,33 54,52" fill="url(#textLines)" opacity="0.44"/>
+      <polygon points="17,26 120,9 149,44 45,64" fill="url(#textLines)" opacity="0.30"/>
+      <polygon points="7,38 111,20 141,56 36,76" fill="url(#textLines)" opacity="0.24"/>
+      <path d="M16 62 C48 39, 66 40, 87 25 S128 11, 153 -2" fill="none" stroke="#9a3333" stroke-width="1.05" opacity="0.86"/>
+      <circle cx="87" cy="25" r="1.6" fill="#9a3333" opacity="0.86"/>
+    </g>
+
+    <text x="24" y="207" class="subtitle" font-size="6.2">谢欣然 著</text>
+    <text x="24" y="222" class="subtitle" font-size="5.2">陕西师范大学出版总社</text>
+  </g>
+
+  <!-- Flaps -->
+  <text x="16" y="36" class="subtitle" font-size="6">作者简介</text>
+  <line x1="16" y1="41" x2="56" y2="41" stroke="#9a3333" stroke-width=".45" opacity=".75"/>
+  <text x="16" y="56" class="body" font-size="4.2">
+    <tspan x="16" dy="0">谢欣然</tspan>
+    <tspan x="16" dy="7">文学理论与文艺学研究者，</tspan>
+    <tspan x="16" dy="7">关注空间理论、西方文论</tspan>
+    <tspan x="16" dy="7">与当代批评范式。</tspan>
+  </text>
+  <text x="492" y="36" class="subtitle" font-size="6">项目说明</text>
+  <line x1="492" y1="41" x2="531" y2="41" stroke="#9a3333" stroke-width=".45" opacity=".75"/>
+  <text x="492" y="56" class="body" font-size="4.2">
+    <tspan x="492" dy="0">国家社科基金项目</tspan>
+    <tspan x="492" dy="7">相关背景</tspan>
+    <tspan x="492" dy="12">陕西师范大学</tspan>
+    <tspan x="492" dy="7">优秀学位论文基础</tspan>
+  </text>
+</svg>
